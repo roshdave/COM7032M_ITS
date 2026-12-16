@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% block content %}
+<h1>{{ c.label }}</h1>
+<div class="grid"><div>
+<div class="card"><h2>The idea</h2><p>{{ c.definition }}</p></div>
+<div class="card"><h2>Worked example</h2><p>{{ example }}</p></div>
+<div class="card"><h2>Watch out for these common mistakes</h2>
+{% for m in misconceptions %}<div class="mis"><h3>{{ m.label }}</h3><div>{{ m.description }}</div></div>{% endfor %}</div>
+</div><div>
+<div class="card"><h2>Your mastery</h2><div class="meter"><div class="bar {{ status }}"><span style="width:{{ (p*100)|round }}%"></span></div><b>{{ (p*100)|round|int }}%</b></div>
+<p class="muted">Status: {{ status }}</p>
+{% if status != 'locked' %}<a class="btn" href="{{ url_for('practice', cid=c.id) }}">Practise</a>{% endif %}</div>
+<div class="card"><h2>Where it fits</h2>
+<p><b>Builds on</b> (inferred chain):<br>{% for p in c.all_prerequisites %}{{ onto.concepts[p].label }}{% if not loop.last %} → {% endif %}{% else %}<span class="muted">nothing, it is a starting point</span>{% endfor %}</p>
+<p><b>Unlocks</b>:<br>{% for d in dependents %}{{ onto.concepts[d].label }}{% if not loop.last %}, {% endif %}{% else %}<span class="muted">nothing further</span>{% endfor %}</p></div>
+</div></div>
+{% endblock %}

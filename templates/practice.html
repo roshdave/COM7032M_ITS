@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% block content %}
+<div class="grid"><div><div class="card">
+<div class="muted">{{ c.label }} · Question {{ q.id }} · difficulty {{ '●' * q.difficulty }}{{ '○' * (3 - q.difficulty) }}</div>
+<p class="question">{{ q.text }}</p>
+<form method="post" action="{{ url_for('answer', qid=q.id) }}" autocomplete="off">
+<label for="ans" class="muted">Your answer (e.g. 3/4 or 1 1/2)</label><br>
+<input type="text" id="ans" name="answer" maxlength="20" autofocus required> <button class="btn" type="submit">Check</button></form>
+</div>
+<div class="card hintbox"><h2>Need help?</h2>
+<button class="btn secondary" onclick="getHint()" id="hb">Show a hint</button>
+<ol id="hints"></ol>
+<p class="muted" style="margin-top:1rem">Or ask the tutor a question (it will guide you, not give the answer):</p>
+<input type="text" id="msg" placeholder="I don't know where to start" style="width:70%"> <button class="btn secondary" onclick="askTutor()">Ask</button>
+<div class="chat" id="chat"></div></div>
+</div><div><div class="card"><h2>Mastery of this concept</h2>
+<div class="meter"><div class="bar"><span style="width:{{ (p*100)|round }}%"></span></div><b>{{ (p*100)|round|int }}%</b></div>
+<p class="muted">Mastery is estimated with Bayesian Knowledge Tracing. Using hints slightly reduces how much a correct answer counts.</p>
+<a href="{{ url_for('concept', cid=c.id) }}">Review the idea</a> · <a href="{{ url_for('dashboard') }}">Dashboard</a></div></div></div>
+<script>
+async function getHint(){const r=await fetch("{{ url_for('hint', qid=q.id) }}");const d=await r.json();
+document.getElementById('hints').innerHTML=d.hints.map(h=>'<li>'+h.replace(/</g,'&lt;')+'</li>').join('');
+if(d.remaining===0){const b=document.getElementById('hb');b.disabled=true;b.textContent='No more hints';}}
+async function askTutor(){const m=document.getElementById('msg').value;const f=new FormData();f.append('message',m);
+const r=await fetch("{{ url_for('ask', qid=q.id) }}",{method:'POST',body:f});const d=await r.json();const c=document.getElementById('chat');
+c.style.display='block';c.textContent=(d.source==='llm'?'Tutor (AI): ':'Tutor: ')+d.text;}
+</script>
+{% endblock %}

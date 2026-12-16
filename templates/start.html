@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<div class="card" style="max-width:560px;margin:2rem auto">
+<h1>Welcome to FractionTutor</h1>
+<p>An intelligent tutor that adapts to you while you learn fractions: what they mean, equivalent fractions, simplifying, comparing, adding, subtracting and mixed numbers.</p>
+<form method="post"><p><label for="p"><b>Choose a nickname</b> (not your real name)</label><br>
+<input type="text" id="p" name="pseudonym" maxlength="20" placeholder="e.g. blue_fox" required></p>
+<p><label><input type="checkbox" name="consent" value="1"> I understand my answers are stored under this nickname only, to personalise my learning, and that I can download or delete them at any time.</label></p>
+<button class="btn" type="submit">Start learning</button></form></div>
+{% endblock %}

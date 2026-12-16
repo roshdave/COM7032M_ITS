@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block content %}
+<h1>Your learning dashboard</h1>
+<div class="grid"><div>
+<div class="card rec {{ rec.kind }}">
+ {% if rec.concept_id %}<h2>{% if rec.kind=='remediate' %}Recommended: fix a misconception{% else %}Recommended next{% endif %}: {{ onto.concepts[rec.concept_id].label }}</h2>
+ <div class="muted"><b>Why this recommendation?</b></div><ul>{% for r in rec.reasons %}<li>{{ r }}</li>{% endfor %}</ul>
+ <a class="btn" href="{{ url_for('practice', cid=rec.concept_id) }}">Practise now</a>
+ <a class="btn secondary" href="{{ url_for('concept', cid=rec.concept_id) }}">Learn the idea first</a>
+ {% else %}<h2>{{ rec.reasons[0] }}</h2>{% endif %}
+</div>
+<div class="card"><h2>Learning pathway</h2>
+{% for c in concepts %}<div class="concept">
+ <a href="{{ url_for('concept', cid=c.id) }}">{{ c.order }}. {{ c.label }}<small>{{ c.level }}{% if c.prerequisites %} · needs: {{ c.prerequisites|labels }}{% endif %}</small></a>
+ <div class="meter"><div class="bar {{ status[c.id] }}"><span style="width:{{ (mastery[c.id]*100)|round }}%"></span></div><small>{{ (mastery[c.id]*100)|round|int }}%</small></div>
+ <span class="tag {{ status[c.id] }}">{{ status[c.id] }}</span></div>{% endfor %}
+</div></div>
+<div>
+<div class="card"><h2>Progress</h2><div class="stats">
+<div class="stat"><b>{{ n_attempts }}</b><span>answers</span></div>
+<div class="stat"><b>{% if n_attempts %}{{ (100*n_correct/n_attempts)|round|int }}%{% else %}–{% endif %}</b><span>accuracy</span></div>
+<div class="stat"><b>{{ streak }}</b><span>streak</span></div></div>
+{% if badges %}<p>{% for b in badges %}<span class="badge">★ {{ b[0] }}</span>{% endfor %}</p>{% endif %}</div>
+<div class="card"><h2>Misconceptions spotted</h2>
+{% if mis_counts %}<table>{% for m, n in mis_counts %}<tr><td>{{ m.label }}</td><td>{{ n }}×</td></tr>{% endfor %}</table>
+{% else %}<p class="muted">None yet. When an answer matches a known misconception, it appears here so you can work on it.</p>{% endif %}</div>
+<div class="card"><h2>Your data</h2><p class="muted">Stored under your nickname only.</p>
+<a class="btn secondary" href="{{ url_for('my_data') }}">Download my data</a>
+<form method="post" action="{{ url_for('delete') }}" style="display:inline" onsubmit="return confirm('Permanently delete all your data?')"><button class="btn danger">Delete</button></form></div>
+</div></div>
+{% endblock %}

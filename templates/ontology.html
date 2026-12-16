@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}
+<h1>Ontology explorer</h1>
+<div class="card"><h2>Knowledge base</h2><div class="stats">
+<div class="stat"><b>{{ stats.classes }}</b><span>classes</span></div><div class="stat"><b>{{ stats.object_properties }}</b><span>object properties</span></div>
+<div class="stat"><b>{{ stats.data_properties }}</b><span>data properties</span></div><div class="stat"><b>{{ stats.individuals }}</b><span>individuals</span></div>
+<div class="stat"><b>{{ stats.asserted_triples }}</b><span>asserted triples</span></div><div class="stat"><b>{{ stats.inferred_triples }}</b><span>inferred triples</span></div></div>
+<p class="muted">OWL 2 RL reasoning completed in {{ stats.reasoning_seconds }} s at start-up.</p></div>
+<div class="card"><h2>Concepts and prerequisites</h2><table><tr><th>#</th><th>Concept</th><th>Class</th><th>Level</th><th>Asserted prerequisites</th><th>Inferred prerequisite chain</th></tr>
+{% for c in concepts %}<tr><td>{{ c.order }}</td><td>{{ c.label }}</td><td>{{ c.category }}</td><td>{{ c.level }}</td>
+<td>{{ c.prerequisites|labels or '–' }}</td>
+<td>{{ c.all_prerequisites|labels or '–' }}</td></tr>{% endfor %}</table></div>
+<div class="card"><h2>Classified by the reasoner (defined classes)</h2><table>
+{% for k, v in defined.items() %}<tr><th>{{ k }}</th><td>{{ v|join(', ') }}</td></tr>{% endfor %}</table></div>
+{% endblock %}

@@ -1,0 +1,1547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ft="http://www.semanticweb.org/com7032m/fraction-tutor#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#operandA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">operandA</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_ComparingFractions_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Comparing fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Are the numerators the same? If so, the smaller denominator gives bigger pieces.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q24: Calculate 1/4 + 2/3.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 1/4 + 2/3.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/4</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/3</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11/12</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">SimplificationQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'simplify'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion"/>
+    <rdfs:label xml:lang="en">Q32: Write 1 5/6 as an improper fraction.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_MixedNumbers"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to_improper</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 1 5/6 as an improper fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1 5/6</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11/6</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">improper</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_MixedWholeAdded"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#requiresKnowledgeOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">requiresKnowledgeOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:comment xml:lang="en">Inferred: assessesConcept o hasPrerequisite (property chain).</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="Na9d4165efcbc4bdca74a2f6e7e6aa49b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_EquivalentFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Equivalent fractions</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Find ?/15 = 2/5. 5 x 3 = 15, so multiply the numerator by 3 as well: 2 x 3 = 6. Answer: 6/15.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingLikeFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#OperationConcept"/>
+    <rdfs:label xml:lang="en">Adding fractions with the same denominator</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">When the denominators are the same, the pieces are the same size, so add the numerators and keep the denominator: a/c + b/c = (a+b)/c.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.25</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingLikeFractions_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingLikeFractions_2"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_AddingLikeFractions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#operationType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">operationType</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_EquivalentFractions_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Equivalent fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Multiply the numerator by that same number.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_SimplifyingFractions_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Simplifying fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Divide both by the highest factor they share.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#ComparisonQuestion"/>
+    <rdfs:label xml:lang="en">Q17: Which fraction is larger: 3/5 or 5/8? Type the lar</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_ComparingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">compare</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Which fraction is larger: 3/5 or 5/8? Type the larger fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/5</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/8</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/8</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_LargerDenominator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#EquivalenceQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">EquivalenceQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'equivalent'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#remediationText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">remediationText</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion"/>
+    <rdfs:label xml:lang="en">Q11: Write 20/30 in its simplest form.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 20/30 in its simplest form.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20/30</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/3</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplest</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q25: Calculate 3/4 + 1/6.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 3/4 + 1/6.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/6</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11/12</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na51735772a17473fa0aa00e6b2fb9b45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N44cfbdbfab7f495b87e9debc409cf674"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion"/>
+    <rdfs:label xml:lang="en">Q34: Write 4 2/5 as an improper fraction.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_MixedNumbers"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to_improper</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 4 2/5 as an improper fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4 2/5</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22/5</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">improper</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_MixedWholeAdded"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Incomplete simplification</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">INCOMPLETE_SIMPLIFY</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Divides by a common factor that is not the highest common factor, so the fraction is not in lowest terms.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Your fraction is equal but can be simplified further. Find the HIGHEST common factor of the numerator and denominator, or keep dividing until no common factor other than 1 remains.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SubtractionQuestion"/>
+    <rdfs:label xml:lang="en">Q27: Calculate 7/8 - 1/2.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SubtractingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subtract</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 7/8 - 1/2.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7/8</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/8</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_SubtractAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q07">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#EquivalenceQuestion"/>
+    <rdfs:label xml:lang="en">Q07: Complete the equivalent fraction: 5/6 = ?/18. Type</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">equivalent</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complete the equivalent fraction: 5/6 = ?/18. Type the whole fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15/18</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AdditiveEquivalence"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_NumeratorOnlyScaling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#IdentificationQuestion"/>
+    <rdfs:label xml:lang="en">Q02: A bar is split into 5 equal parts and 2 parts are </rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">identify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A bar is split into 5 equal parts and 2 parts are shaded. What fraction is shaded?</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/5</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/5</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_PartPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#DiagnosticQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">DiagnosticQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Any question able to reveal at least one misconception.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="Na8093827a3d24206b9ee71a9edf7cc89"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#ComparisonQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">ComparisonQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'compare'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9d4165efcbc4bdca74a2f6e7e6aa49b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#assessesConcept"/>
+    <rdf:rest rdf:nodeID="N3866de460459472a9404e4f8f9a91e4b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion"/>
+    <rdfs:label xml:lang="en">Q31: Write 3 3/4 as an improper fraction.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_MixedNumbers"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to_improper</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 3 3/4 as an improper fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3 3/4</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15/4</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">improper</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_MixedWholeAdded"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q19: Calculate 2/7 + 3/7.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingLikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 2/7 + 3/7.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/7</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/7</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/7</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_SubtractingUnlikeFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#OperationConcept"/>
+    <rdfs:label xml:lang="en">Subtracting fractions with different denominators</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Subtraction follows the same steps as addition: find a common denominator, rewrite both fractions, subtract the numerators, then simplify.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_SubtractAcross"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_SubtractingUnlikeFractions_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_SubtractingUnlikeFractions_2"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_SubtractingUnlikeFractions_3"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_SubtractingUnlikeFractions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#targetsMisconception">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">targetsMisconception</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:comment xml:lang="en">A question whose distractor pattern can reveal this misconception.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N41dbbc2fc2994163a9765e1164205288">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#PedagogicalResource"/>
+    <rdf:rest rdf:nodeID="N04b55c1f99a84bfdac2f2a90e94cb53b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q03">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#IdentificationQuestion"/>
+    <rdfs:label xml:lang="en">Q03: In a group of 10 equal-sized tiles, 7 are blue. Wh</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">identify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In a group of 10 equal-sized tiles, 7 are blue. What fraction of the tiles is blue?</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7/10</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7/10</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_PartPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_AdditiveEquivalence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Additive equivalence</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ADDITIVE_EQUIV</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adds the same number to numerator and denominator, believing this keeps the fraction equal.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Equivalent fractions come from MULTIPLYING (or dividing) top and bottom by the same number. Adding changes the size of the fraction: 1/2 is not equal to 2/3.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_PartPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Part-part confusion</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PART_PART</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Writes shaded parts over unshaded parts instead of shaded parts over the whole.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The denominator counts ALL the equal parts in the whole, not just the parts that are left over. Count every part, then put the shaded parts on top.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion"/>
+    <rdfs:label xml:lang="en">Q13: Write 45/60 in its simplest form.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 45/60 in its simplest form.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">45/60</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplest</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf44fcf2745b843e995c6e6fd7d835939">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdf:rest rdf:nodeID="Nc0e8e91c7fb0466ab0c8c85c126ba47e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#correctAnswer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">correctAnswer</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02ee27c87c22462492f69fdfd77ed4f4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#isAssessedBy"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93e9f964df954d1090fa2e8f0f828ed0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Learner"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">MixedNumberQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'mixed'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc45c2d45578e414aac5634f47513cf2f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdf:rest rdf:nodeID="Nc44735b173bd4d3f98086795eae91cea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#RepresentationConcept"/>
+    <rdfs:label xml:lang="en">Equivalent fractions</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Equivalent fractions have the same value even though they look different, e.g. 1/2 = 2/4 = 3/6. You make an equivalent fraction by multiplying or dividing the numerator and denominator by the same non-zero number.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AdditiveEquivalence"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_NumeratorOnlyScaling"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_EquivalentFractions_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_EquivalentFractions_2"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_EquivalentFractions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q21: Calculate 5/12 + 5/12. Simplify if you can.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingLikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 5/12 + 5/12. Simplify if you can.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/12</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/12</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_MixedNumbers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberConcept"/>
+    <rdfs:label xml:lang="en">Mixed numbers and improper fractions</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A mixed number such as 2 1/3 combines a whole number and a proper fraction. To convert it to an improper fraction, multiply the whole number by the denominator and add the numerator: 2 1/3 = 7/3.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions"/>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_MixedWholeAdded"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_MixedNumbers_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_MixedNumbers_2"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_MixedNumbers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#AdvancedConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">AdvancedConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:comment xml:lang="en">Any concept whose difficulty level is Advanced.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N4df7d4949e274a2693ce57c4e1e87c65"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#isPrerequisiteOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">isPrerequisiteOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasPrerequisite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_ComparingFractions_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Comparing fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Otherwise rewrite both fractions with a common denominator and compare the numerators.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SubtractionQuestion"/>
+    <rdfs:label xml:lang="en">Q28: Calculate 5/6 - 1/4.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SubtractingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subtract</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 5/6 - 1/4.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/4</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7/12</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_SubtractAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5785d196c3e4e6fac4fb87cd6bab7ab">
+    <rdf:first rdf:nodeID="N098ee69c5f234ffdb8e37bbe401eeb81"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion"/>
+    <rdfs:label xml:lang="en">Q30: Write 2 1/3 as an improper fraction.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_MixedNumbers"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to_improper</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 2 1/3 as an improper fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2 1/3</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7/3</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">improper</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_MixedWholeAdded"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_SubtractingUnlikeFractions_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 3: Subtracting fractions with different denominators</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Simplify your answer if possible.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Misconception</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:subClassOf rdf:nodeID="N05fd89117dc6480eb8a8829b998e325b"/>
+    <rdfs:comment xml:lang="en">A documented systematic error in learners' fraction reasoning.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Learner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Learner</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:comment xml:lang="en">A pseudonymous learner. Learner state is stored outside the ontology (see report §4.11).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#exampleText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">exampleText</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion"/>
+    <rdfs:label xml:lang="en">Q10: Write 12/18 in its simplest form.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 12/18 in its simplest form.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12/18</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/3</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplest</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#misconceptionDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">misconceptionDescription</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SubtractionQuestion"/>
+    <rdfs:label xml:lang="en">Q29: Calculate 2/3 - 1/5.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SubtractingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subtract</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 2/3 - 1/5.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/3</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/5</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7/15</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_SubtractAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N46375a46b0854be4a21c82d33dd87790">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasDifficultyLevel"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingLikeFractions_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Adding fractions with the same denominator</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The denominators are already the same, so the pieces are the same size.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#IdentificationQuestion"/>
+    <rdfs:label xml:lang="en">Q01: A pizza is cut into 8 equal slices and 3 slices ar</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">identify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A pizza is cut into 8 equal slices and 3 slices are eaten. What fraction of the pizza is eaten?</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/8</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/8</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_PartPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Concept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Concept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:subClassOf rdf:nodeID="N80e79676f4b44ebdbfbd338532e13913"/>
+    <rdfs:comment xml:lang="en">A knowledge component (skill) the learner must master.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hasWorkedExample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">hasWorkedExample</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#ChallengeQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">ChallengeQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Any question at Advanced difficulty.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N33e54f5f9c1c489986798bb1549a2ad7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#bktPSlip">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">bktPSlip</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment xml:lang="en">BKT P(S): slip probability.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#bktPInit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">bktPInit</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment xml:lang="en">Bayesian Knowledge Tracing P(L0): prior probability of mastery.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#OperationConcept"/>
+    <rdfs:label xml:lang="en">Adding fractions with different denominators</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">To add fractions with different denominators, first rewrite them as equivalent fractions with a common denominator (ideally the lowest common multiple), then add the numerators and simplify the result.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingLikeFractions"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingUnlikeFractions_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingUnlikeFractions_2"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingUnlikeFractions_3"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_AddingUnlikeFractions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q08">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#EquivalenceQuestion"/>
+    <rdfs:label xml:lang="en">Q08: Complete the equivalent fraction: 4/5 = ?/35. Type</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">equivalent</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complete the equivalent fraction: 4/5 = ?/35. Type the whole fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4/5</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28/35</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AdditiveEquivalence"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_NumeratorOnlyScaling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_SimplifyingFractions_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 3: Simplifying fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Check: do the new numerator and denominator share any factor other than 1?</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#isMisconceptionOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">isMisconceptionOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasCommonMisconception"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#FractionConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">FractionConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:subClassOf rdf:nodeID="N89a83fc34ea7497e8035f78575d4a199"/>
+    <rdfs:subClassOf rdf:nodeID="N02ee27c87c22462492f69fdfd77ed4f4"/>
+    <rdfs:comment xml:lang="en">A knowledge component in the fractions domain.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">DifficultyLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:comment xml:lang="en">Enumerated difficulty bands.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N929bef9ad2054726a16d1620f0ddd70f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#difficultyScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">difficultyScore</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingUnlikeFractions_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 3: Adding fractions with different denominators</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Add the numerators, keep the common denominator, then simplify.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion"/>
+    <rdfs:label xml:lang="en">Q12: Write 18/24 in its simplest form.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 18/24 in its simplest form.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18/24</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplest</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#FoundationalConceptCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">FoundationalConceptCandidate</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:comment xml:lang="en">Any concept that is a prerequisite of at least one other concept.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N420a263b8ce64276a7c5557ac6eb794c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N57017ce3bc304bfd9ace8e92cc5ac7e7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdf:rest rdf:nodeID="Na8b4e11d2c3948b88f42744dda0fe4af"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q23: Calculate 2/5 + 1/10. Simplify if you can.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 2/5 + 1/10. Simplify if you can.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/5</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/10</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q09">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion"/>
+    <rdfs:label xml:lang="en">Q09: Write 6/8 in its simplest form.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Write 6/8 in its simplest form.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6/8</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simplest</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_FractionMeaning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Understanding fractions</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A chocolate bar has 6 equal pieces and you eat 4. The whole has 6 parts (denominator = 6) and you ate 4 of them (numerator = 4), so you ate 4/6 of the bar.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#assessesConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">assessesConcept</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:comment xml:lang="en">The concept for which a question provides evidence.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <rdfs:comment xml:lang="en">Domain ontology for an Intelligent Tutoring System that teaches fraction concepts (meaning, equivalence, simplification, comparison, addition, subtraction and mixed numbers) to learners aged 10-13 (UK Key Stage 2/3).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#RepresentationConcept"/>
+    <rdfs:label xml:lang="en">Understanding fractions</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A fraction a/b describes a equal parts out of a whole that has been split into b equal parts. The denominator b tells you how many equal parts make the whole; the numerator a tells you how many of those parts you have.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPGuess>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_PartPart"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_FractionMeaning_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_FractionMeaning_2"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_FractionMeaning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_EquivalentFractions_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Equivalent fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">What do you multiply the old denominator by to get the new denominator?</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#ComparisonQuestion"/>
+    <rdfs:label xml:lang="en">Q14: Which fraction is larger: 1/3 or 1/5? Type the lar</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_ComparingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">compare</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Which fraction is larger: 1/3 or 1/5? Type the larger fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/3</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/5</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/3</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_LargerDenominator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#PedagogicalResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">PedagogicalResource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:comment xml:lang="en">Instructional material attached to a concept.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hasDifficultyLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">hasDifficultyLevel</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q05">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#EquivalenceQuestion"/>
+    <rdfs:label xml:lang="en">Q05: Complete the equivalent fraction: 2/3 = ?/12. Type</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">equivalent</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complete the equivalent fraction: 2/3 = ?/12. Type the whole fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/3</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8/12</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AdditiveEquivalence"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_NumeratorOnlyScaling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_SubtractingUnlikeFractions_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Subtracting fractions with different denominators</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rewrite both fractions, then subtract the second numerator from the first.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#detectionRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">detectionRule</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Identifier of the diagnostic rule that predicts this misconception's wrong answer.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q18: Calculate 1/5 + 2/5.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingLikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 1/5 + 2/5.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/5</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/5</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/5</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#ComparisonQuestion"/>
+    <rdfs:label xml:lang="en">Q16: Which fraction is larger: 1/2 or 4/9? Type the lar</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_ComparingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">compare</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Which fraction is larger: 1/2 or 4/9? Type the larger fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4/9</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_LargerDenominator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_SubtractingUnlikeFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Subtracting fractions with different denominators</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6 - 1/4: LCM(6, 4) = 12. 5/6 = 10/12 and 1/4 = 3/12. 10/12 - 3/12 = 7/12.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#answerForm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">answerForm</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">'any' = any equivalent fraction; 'simplest' = lowest terms; 'exact' = exact numerator/denominator; 'improper' = improper fraction.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q04">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#IdentificationQuestion"/>
+    <rdfs:label xml:lang="en">Q04: A shape has 6 equal parts and only 1 part is NOT s</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_FractionMeaning"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">identify</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A shape has 6 equal parts and only 1 part is NOT shaded. What fraction is shaded?</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6</ft:operandA>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_PartPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#questionText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">questionText</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_ComparingFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#RelationConcept"/>
+    <rdfs:label xml:lang="en">Comparing fractions</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">To compare fractions, rewrite them with a common denominator and compare the numerators. With the same numerator, the fraction with the smaller denominator is larger because its pieces are bigger.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_LargerDenominator"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_ComparingFractions_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_ComparingFractions_2"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_ComparingFractions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel"/>
+    <rdfs:label xml:lang="en">Beginner</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q06">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#EquivalenceQuestion"/>
+    <rdfs:label xml:lang="en">Q06: Complete the equivalent fraction: 3/4 = ?/20. Type</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">equivalent</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complete the equivalent fraction: 3/4 = ?/20. Type the whole fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15/20</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AdditiveEquivalence"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_NumeratorOnlyScaling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q33">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion"/>
+    <rdfs:label xml:lang="en">Q33: Calculate 1 1/2 + 2 1/3. You may answer as a mixed</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_MixedNumbers"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 1 1/2 + 2 1/3. You may answer as a mixed number or an improper fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1 1/2</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2 1/3</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23/6</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N04b55c1f99a84bfdac2f2a90e94cb53b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel"/>
+    <rdf:rest rdf:nodeID="N93e9f964df954d1090fa2e8f0f828ed0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8b4e11d2c3948b88f42744dda0fe4af">
+    <rdf:first rdf:nodeID="N541127a9e5b24a55bf57103287162925"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_SimplifyingFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Simplifying fractions</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Simplify 18/24. HCF(18, 24) = 6. 18 / 6 = 3 and 24 / 6 = 4, so 18/24 = 3/4.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#curriculumOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">curriculumOrder</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N792e6e9cc49441649da7a6d52c3530b7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#assessesConcept"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#RepresentationConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">RepresentationConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#FractionConcept"/>
+    <rdfs:comment xml:lang="en">Concepts about what a fraction represents and how it can be rewritten.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingUnlikeFractions_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Adding fractions with different denominators</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Find the lowest common multiple of the two denominators.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">MixedNumberConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#FractionConcept"/>
+    <rdfs:comment xml:lang="en">Concepts involving mixed numbers and improper fractions.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hasCommonMisconception">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">hasCommonMisconception</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0e8e91c7fb0466ab0c8c85c126ba47e">
+    <rdf:first rdf:nodeID="Nbe0d0308a32a4486a9ee4e474cab6e6d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_NumeratorOnlyScaling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Scaling the numerator only</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NUMERATOR_ONLY</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Multiplies only the numerator (or only the denominator) when making an equivalent fraction.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Whatever you do to the denominator you must also do to the numerator. If 3 became 12 (x4), the numerator must also be multiplied by 4.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_FractionMeaning_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Understanding fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Now count the parts the question asks about. That number goes on the top.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_MixedWholeAdded">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Whole number added to numerator</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIXED_WHOLE_ADD</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Converts a mixed number by adding the whole number to the numerator (e.g. 2 1/3 = 3/3).</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Each whole is worth (denominator) parts. Multiply the whole number by the denominator, then add the numerator: 2 1/3 = (2x3+1)/3 = 7/3.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SubtractionQuestion"/>
+    <rdfs:label xml:lang="en">Q26: Calculate 3/4 - 1/3.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_SubtractingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subtract</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 3/4 - 1/3.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/3</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/12</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_SubtractAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel"/>
+    <rdfs:label xml:lang="en">Intermediate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe0d0308a32a4486a9ee4e474cab6e6d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasDifficultyLevel"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_SimplifyingFractions_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Simplifying fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">List the factors of the numerator and the denominator.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N89a83fc34ea7497e8035f78575d4a199">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasHint"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingUnlikeFractions_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Adding fractions with different denominators</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rewrite each fraction with that denominator, scaling the numerators too.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb6709c52e84f4f8a8e106d471ff759cb">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberQuestion"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Hint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Hint</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#PedagogicalResource"/>
+    <rdfs:comment xml:lang="en">A graduated scaffold shown on request.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c6b508f01f24203bbdfc481072a62e7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#targetsMisconception"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#ComparisonQuestion"/>
+    <rdfs:label xml:lang="en">Q15: Which fraction is larger: 2/7 or 2/9? Type the lar</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_ComparingFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">compare</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Which fraction is larger: 2/7 or 2/9? Type the larger fraction.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/7</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/9</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/7</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exact</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_LargerDenominator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05fd89117dc6480eb8a8829b998e325b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#isMisconceptionOf"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q22: Calculate 1/2 + 1/3.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingUnlikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 1/2 + 1/3.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/3</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5/6</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf9d38f8ac70e455eb7484af110ae10b0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdf:rest rdf:nodeID="N41dbbc2fc2994163a9765e1164205288"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hintOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">hintOrder</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a3b99faea33418fb8d45308e29a56b1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#RepresentationConcept"/>
+    <rdf:rest rdf:nodeID="Nb331c3fc74ae49b4bf23e82c9b131f36"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_AddingLikeFractions_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Adding fractions with the same denominator</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Add only the numerators and keep the denominator. Simplify if you can.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5cd21e1eca394dafa9a7e7007476ae50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N7256f1faae904ddc87c35d9aab10741e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#bktPGuess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">bktPGuess</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment xml:lang="en">BKT P(G): guess probability.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80e79676f4b44ebdbfbd338532e13913">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasPrerequisite"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#isAssessedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">isAssessedBy</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#assessesConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Q20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion"/>
+    <rdfs:label xml:lang="en">Q20: Calculate 3/8 + 1/8. Simplify if you can.</rdfs:label>
+    <ft:assessesConcept rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_AddingLikeFractions"/>
+    <ft:operationType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">add</ft:operationType>
+    <ft:questionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculate 3/8 + 1/8. Simplify if you can.</ft:questionText>
+    <ft:operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/8</ft:operandA>
+    <ft:operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/8</ft:operandB>
+    <ft:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2</ft:correctAnswer>
+    <ft:answerForm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">any</ft:answerForm>
+    <ft:difficultyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:difficultyScore>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:targetsMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na34801a33c794e7f85521abe8e6bff93">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#EquivalenceQuestion"/>
+    <rdf:rest rdf:nodeID="N22ade88504f64c31a0c8dac3e96a478a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#C_SimplifyingFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#RepresentationConcept"/>
+    <rdfs:label xml:lang="en">Simplifying fractions</rdfs:label>
+    <ft:curriculumOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ft:curriculumOrder>
+    <ft:hasDifficultyLevel rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <ft:definitionText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A fraction is in its simplest form (lowest terms) when the numerator and denominator have no common factor other than 1. Divide both by their highest common factor (HCF) to simplify.</ft:definitionText>
+    <ft:bktPInit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</ft:bktPInit>
+    <ft:bktPTransit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPTransit>
+    <ft:bktPSlip rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1</ft:bktPSlip>
+    <ft:bktPGuess rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</ft:bktPGuess>
+    <ft:hasPrerequisite rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#C_EquivalentFractions"/>
+    <ft:hasCommonMisconception rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#M_IncompleteSimplification"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_SimplifyingFractions_1"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_SimplifyingFractions_2"/>
+    <ft:hasHint rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#H_SimplifyingFractions_3"/>
+    <ft:hasWorkedExample rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WE_SimplifyingFractions"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N098ee69c5f234ffdb8e37bbe401eeb81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#targetsMisconception"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">hasPrerequisite</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:comment xml:lang="en">c1 hasPrerequisite c2: c2 must be mastered before c1. Transitive, so the reasoner infers the full prerequisite chain.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#IdentificationQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">IdentificationQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'identify'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">WorkedExample</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#PedagogicalResource"/>
+    <rdfs:comment xml:lang="en">A fully solved example demonstrating a concept.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_MixedNumbers_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 2: Mixed numbers and improper fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Multiply the whole number by the denominator, then add the numerator. Keep the same denominator.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_MixedNumbers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Mixed numbers and improper fractions</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Convert 3 2/5: 3 x 5 = 15 fifths, plus 2 fifths = 17 fifths, so 3 2/5 = 17/5.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#operandB">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">operandB</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e74b331e348409d8399c42fda241879">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#ComparisonQuestion"/>
+    <rdf:rest rdf:nodeID="Nc45c2d45578e414aac5634f47513cf2f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#AdditionQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">AdditionQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'add'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5d224ef9207c43f38f2c7a6350f01df2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#isPrerequisiteOf"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naae58d930d09454b8756bb9baf6fb82b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N7587880c189248ce985ff42614d33613"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#pseudonymId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">pseudonymId</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Learner"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_AddAcross">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Adding across</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ADD_ACROSS</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adds numerators together and denominators together (e.g. 1/2 + 1/3 = 2/5).</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Denominators name the SIZE of the pieces; they are not added. First make the denominators the same, then add only the numerators.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_AddingLikeFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Adding fractions with the same denominator</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2/9 + 4/9: the pieces are ninths, so 2 ninths + 4 ninths = 6 ninths = 6/9 = 2/3.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_DenominatorOnlyConversion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Converting the denominator only</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DENOM_ONLY</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Finds a common denominator but forgets to scale the numerators.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">When you multiply the denominator to make it common, you must multiply the numerator by the SAME number, otherwise the fraction changes value.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_MixedNumbers_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Mixed numbers and improper fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">How many thirds (or quarters, etc.) are in one whole?</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb331c3fc74ae49b4bf23e82c9b131f36">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#RelationConcept"/>
+    <rdf:rest rdf:nodeID="Nb0ab897a31d1444e8f6cb30a8a66594d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0ab897a31d1444e8f6cb30a8a66594d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#OperationConcept"/>
+    <rdf:rest rdf:nodeID="N49be937a74d448baa7743f72e62e9229"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_SubtractingUnlikeFractions_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Subtracting fractions with different denominators</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Find a common denominator first.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_AddingUnlikeFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Adding fractions with different denominators</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/4 + 1/6: LCM(4, 6) = 12. 1/4 = 3/12 and 1/6 = 2/12. 3/12 + 2/12 = 5/12.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N929bef9ad2054726a16d1620f0ddd70f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nadb59bdda8034189b6ac18682a8904a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#definitionText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">definitionText</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N49be937a74d448baa7743f72e62e9229">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#MixedNumberConcept"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_LargerDenominator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Larger denominator means larger fraction</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LARGER_DENOM</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assumes a fraction with a bigger denominator is bigger, applying whole-number reasoning.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A larger denominator means the whole is cut into MORE pieces, so each piece is SMALLER. Compare using a common denominator or by picturing the pieces.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#RelationConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">RelationConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#FractionConcept"/>
+    <rdfs:comment xml:lang="en">Concepts about the ordering of fractions.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hintText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">hintText</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6add052de1044d2f8a482841e75ab9cf">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdf:rest rdf:nodeID="Nd5eab2855f1b489f8eadc910aa15abee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#M_SubtractAcross">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Misconception"/>
+    <rdfs:label xml:lang="en">Subtracting across</rdfs:label>
+    <ft:detectionRule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SUBTRACT_ACROSS</ft:detectionRule>
+    <ft:misconceptionDescription rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Subtracts numerators and denominators separately.</ft:misconceptionDescription>
+    <ft:remediationText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Like addition, you can only subtract pieces of the same size. Rewrite both fractions with a common denominator, then subtract the numerators only.</ft:remediationText>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nadb59bdda8034189b6ac18682a8904a1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <rdf:rest rdf:nodeID="Nad826c76fda84a81b47581e039c80498"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1310c21fd48e46b789df5375c1bf819e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdf:rest rdf:nodeID="Ne5785d196c3e4e6fac4fb87cd6bab7ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd73961b1813345429ac20c997f1bbfa4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ndda989aed78e46c5b04cce3c85475ef6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#bktPTransit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">bktPTransit</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment xml:lang="en">BKT P(T): learning rate.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N420a263b8ce64276a7c5557ac6eb794c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6add052de1044d2f8a482841e75ab9cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0e022acadf504823b1b94f9f21b4f97d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N1a3b99faea33418fb8d45308e29a56b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7256f1faae904ddc87c35d9aab10741e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdf:rest rdf:nodeID="N63e4d5dc54f24e2d89dcdb5284c868b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nad826c76fda84a81b47581e039c80498">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <rdf:rest rdf:nodeID="Ncb91b97a0dae4df894b8efbbe2b16837"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc44735b173bd4d3f98086795eae91cea">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SubtractionQuestion"/>
+    <rdf:rest rdf:nodeID="Nb6709c52e84f4f8a8e106d471ff759cb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb91b97a0dae4df894b8efbbe2b16837">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#OperationConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">OperationConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#FractionConcept"/>
+    <rdfs:comment xml:lang="en">Concepts about arithmetic operations on fractions.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#hasHint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">hasHint</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Concept"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Question">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Question</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity"/>
+    <rdfs:subClassOf rdf:nodeID="N792e6e9cc49441649da7a6d52c3530b7"/>
+    <rdfs:subClassOf rdf:nodeID="N46375a46b0854be4a21c82d33dd87790"/>
+    <rdfs:subClassOf rdf:nodeID="N8c6b508f01f24203bbdfc481072a62e7"/>
+    <rdfs:comment xml:lang="en">An assessment item that provides evidence about one concept.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N33e54f5f9c1c489986798bb1549a2ad7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nf44fcf2745b843e995c6e6fd7d835939"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N22ade88504f64c31a0c8dac3e96a478a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#SimplificationQuestion"/>
+    <rdf:rest rdf:nodeID="N2e74b331e348409d8399c42fda241879"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#SubtractionQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">SubtractionQuestion</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdfs:comment xml:lang="en">Questions whose operationType is 'subtract'.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#WE_ComparingFractions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdfs:label xml:lang="en">Worked example: Comparing fractions</rdfs:label>
+    <ft:exampleText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Which is larger, 2/3 or 3/5? Common denominator 15: 2/3 = 10/15 and 3/5 = 9/15. 10 &gt; 9, so 2/3 is larger.</ft:exampleText>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N541127a9e5b24a55bf57103287162925">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasDifficultyLevel"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#H_FractionMeaning_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdfs:label xml:lang="en">Hint 1: Understanding fractions</rdfs:label>
+    <ft:hintText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Count how many equal parts the whole is split into. That number goes on the bottom.</ft:hintText>
+    <ft:hintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ft:hintOrder>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2c95e37f062451c9f973960489440ff">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Intermediate"/>
+    <rdf:rest rdf:nodeID="N81942512dd024533990ab66a283d798a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndda989aed78e46c5b04cce3c85475ef6">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#IdentificationQuestion"/>
+    <rdf:rest rdf:nodeID="Na34801a33c794e7f85521abe8e6bff93"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8093827a3d24206b9ee71a9edf7cc89">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N1310c21fd48e46b789df5375c1bf819e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a8a0db073194b7996bef9656cfdbf7f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#WorkedExample"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7587880c189248ce985ff42614d33613">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Hint"/>
+    <rdf:rest rdf:nodeID="N2a8a0db073194b7996bef9656cfdbf7f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81942512dd024533990ab66a283d798a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N63e4d5dc54f24e2d89dcdb5284c868b7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Question"/>
+    <rdf:rest rdf:nodeID="Nf9d38f8ac70e455eb7484af110ae10b0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#Advanced">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#DifficultyLevel"/>
+    <rdfs:label xml:lang="en">Advanced</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4df7d4949e274a2693ce57c4e1e87c65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N57017ce3bc304bfd9ace8e92cc5ac7e7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5eab2855f1b489f8eadc910aa15abee">
+    <rdf:first rdf:nodeID="N5d224ef9207c43f38f2c7a6350f01df2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/com7032m/fraction-tutor#TutoringEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">TutoringEntity</rdfs:label>
+    <rdfs:comment xml:lang="en">Root of all tutoring-domain classes.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N44cfbdbfab7f495b87e9debc409cf674">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#Beginner"/>
+    <rdf:rest rdf:nodeID="Nb2c95e37f062451c9f973960489440ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3866de460459472a9404e4f8f9a91e4b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/com7032m/fraction-tutor#hasPrerequisite"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% block content %}
+<div class="grid"><div><div class="card">
+<div class="muted">{{ c.label }} · {{ q.id }}</div><p class="question">{{ q.text }}</p>
+<p>You answered <b>{{ answer }}</b></p>
+<p class="result {{ 'ok' if result.correct else 'bad' }}">{{ result.message }}</p>
+{% if not result.correct %}<p>The correct answer is <b>{{ q.answer }}</b>.</p>{% endif %}
+{% for m in found %}<div class="mis"><h3>Possible misconception: {{ m.label }}</h3>
+<p class="muted">Why we think so: your answer is exactly what this mistake produces. {{ m.description }}</p>
+<p><b>How to fix it:</b> {{ m.remediation }}</p></div>{% endfor %}
+{% if not result.correct and not found %}<div class="hintbox"><b>Step-by-step:</b><ol>{% for h in hints %}<li>{{ h }}</li>{% endfor %}</ol></div>{% endif %}
+<a class="btn" href="{{ url_for('practice', cid=c.id) }}">Next question</a> <a class="btn secondary" href="{{ url_for('dashboard') }}">Dashboard</a>
+</div></div><div>
+<div class="card"><h2>Mastery update</h2>
+<div class="meter"><div class="bar{{ ' mastered' if p_after >= threshold }}"><span style="width:{{ (p_after*100)|round }}%"></span></div><b>{{ (p_after*100)|round|int }}%</b></div>
+<p class="muted">{{ (p_before*100)|round|int }}% → {{ (p_after*100)|round|int }}% (BKT)</p>
+{% if mastered_now %}<p class="badge">★ Concept mastered!</p>{% endif %}</div>
+<div class="card rec {{ rec.kind }}"><h2>What next?</h2>{% if rec.concept_id %}<p><b>{{ onto.concepts[rec.concept_id].label }}</b></p>
+<ul>{% for r in rec.reasons %}<li>{{ r }}</li>{% endfor %}</ul>
+<a class="btn secondary" href="{{ url_for('practice', cid=rec.concept_id) }}">Go</a>{% else %}<p>{{ rec.reasons[0] }}</p>{% endif %}</div>
+</div></div>
+{% endblock %}

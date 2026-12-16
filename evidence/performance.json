@@ -1,0 +1,27 @@
+{
+  "ontology_load_and_reasoning_s": 2.66,
+  "Dashboard": {
+    "median_ms": 3.7,
+    "p95_ms": 4.1
+  },
+  "Concept page": {
+    "median_ms": 13.8,
+    "p95_ms": 15.1
+  },
+  "Practice (question selection)": {
+    "median_ms": 3.0,
+    "p95_ms": 3.2
+  },
+  "Submit answer (check+diagnose+BKT)": {
+    "median_ms": 45.5,
+    "p95_ms": 67.1
+  },
+  "Hint request": {
+    "median_ms": 16.5,
+    "p95_ms": 31.2
+  },
+  "Ontology explorer": {
+    "median_ms": 133.2,
+    "p95_ms": 272.9
+  }
+}
